@@ -1,0 +1,21 @@
+# --- general ---
+.DS_Store
+.env
+.env.local
+*.log
+.idea/
+.vscode/
+*.iml
+
+# --- backend ---
+backend/target/
+backend/.mvn/
+backend/HELP.md
+backend/mvnw
+backend/mvnw.cmd
+
+# --- frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
